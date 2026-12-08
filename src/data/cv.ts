@@ -141,7 +141,7 @@ export const cv: Cv = {
 	positions: [
 		{
 			company: "NoRedInk",
-			title: "Software Engineer II",
+			title: "Senior Software Engineer",
 			start: "2022-04",
 			end: null,
 			location: "Remote",
