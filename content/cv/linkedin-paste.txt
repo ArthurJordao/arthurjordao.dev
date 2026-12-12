@@ -6,11 +6,9 @@
 Software Engineer | Functional programming and distributed systems
 
 ## ABOUT
-Self-taught software engineer. Four years writing Haskell in production at NoRedInk, and before that Clojure on Nubank's lending infrastructure.
+I've been programming since I was 12, and it still feels the same: the small thrill of getting something to work, and then the slower pleasure of finding a simpler way to do it. I'm self-taught. For the last four years I've written Haskell at NoRedInk, and before that Clojure on Nubank's lending team.
 
-Most of what I have built lives where correctness is not optional. At Nubank I took payments out of the personal loan domain into a service of their own, settling boleto and Pix directly with the services that move money, idempotent end to end. I led the online underwriting path, where features depend on other features and the engine resolves them as a DAG. At NoRedInk I proposed backing our event platform's editor with GitHub rather than a CMS: definitions are versioned YAML, review and audit come free, and CI generates typed clients for Ruby, Elm and Haskell.
-
-I care about pair programming and about tests that let you change things without fear — less as principles than as the reason those systems stayed safe to touch.
+I like the problems where you have to slow down and think, and I like solving them with other people: pairing, talking through a design, and writing tests that make it easy for the next person to change things.
 
 Outside work: finance, business and philosophy, the gym, chess, and baking cakes.
 
