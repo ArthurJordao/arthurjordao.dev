@@ -126,11 +126,13 @@ export const cv: Cv = {
 	linkedinAbout: [
 		"I've been programming since I was 12, and it still feels the same: the small thrill of " +
 			"getting something to work, and then the slower pleasure of finding a simpler way to " +
-			"do it. I'm self-taught. For the last four years I've written Haskell at NoRedInk, and " +
-			"before that Clojure on Nubank's lending team.",
+			"do it. I'm self-taught, and I'm still learning something new most weeks.",
+		"Functional programming is what got me hooked for good. For the last four years I've " +
+			"written Haskell at NoRedInk, and before that Clojure on Nubank's lending team, where " +
+			"I also got to work on distributed systems.",
 		"I like the problems where you have to slow down and think, and I like solving them " +
-			"with other people: pairing, talking through a design, and writing tests that make it " +
-			"easy for the next person to change things.",
+			"with other people: pairing, talking through a design, and keeping a test suite and " +
+			"CI that make it easy for the next person to change things.",
 		"Outside work: finance, business and philosophy, the gym, chess, and baking cakes.",
 		"hi@arthurjordao.dev · github.com/ArthurJordao",
 	].join("\n\n"),
